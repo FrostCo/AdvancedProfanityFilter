@@ -7,6 +7,7 @@ import DataMigration from '@APF/DataMigration';
 import Bookmarklet from '@APF/bookmarklet';
 import Logger from '@APF/lib/Logger';
 import Translation from '@APF/Translation';
+import translations from '@APF/translations.js';
 import {
   booleanToNumber,
   deepCloneJson,
@@ -23,6 +24,12 @@ import {
 } from '@APF/lib/helper';
 import type { Message } from '@APF/Background';
 import type { Statistics } from '@APF/WebFilter';
+
+/** Names of the languages the extension ships, shown in the language picker. */
+const LANGUAGE_NAMES: Record<string, string> = {
+  ar: 'العربية',
+  en: 'English',
+};
 import type { WordOptions } from '@APF/lib/Word';
 
 export interface ConfirmModalSettings {
@@ -252,6 +259,8 @@ export default class OptionPage {
     document.getElementById('generalSettingsHeader').textContent = this.t(
       'options:settingsPage.headers.generalSettings',
     );
+    document.getElementById('languageName').textContent = this.t('options:settingsPage.labels.language');
+    document.getElementById('languageNote').textContent = this.t('options:settingsPage.notes.language');
     document.getElementById('preserveFirstName').textContent = this.t(
       'options:settingsPage.labels.censorPreserveFirst',
     );
@@ -1563,6 +1572,15 @@ export default class OptionPage {
     showSummary.checked = this.cfg.showSummary;
     showUpdateNotification.checked = this.cfg.showUpdateNotification;
     filterWordList.checked = this.cfg.filterWordList;
+    const languageSelect = document.getElementById('language') as HTMLSelectElement;
+    languageSelect.innerHTML = '';
+    Object.keys(translations).forEach((code) => {
+      const option = document.createElement('option');
+      option.value = code;
+      option.textContent = LANGUAGE_NAMES[code] ?? code;
+      languageSelect.appendChild(option);
+    });
+    languageSelect.value = this.cfg.language;
 
     // Censor Settings
     const preserveFirst = document.getElementById('preserveFirst') as HTMLInputElement;
@@ -2131,6 +2149,12 @@ export default class OptionPage {
     }
   }
 
+  async updateLanguage(language: string) {
+    this.cfg.language = language;
+    await this.translation.changeLanguage(language);
+    await this.saveOptions();
+  }
+
   async saveOptions() {
     // The load error modal is already explaining why the page is unusable
     if (this.configLoadFailed) {
@@ -2502,6 +2526,9 @@ export default class OptionPage {
     });
     document.getElementById('showUpdateNotification').addEventListener('click', (evt) => {
       this.saveOptions();
+    });
+    document.getElementById('language').addEventListener('change', (evt) => {
+      this.updateLanguage((evt.target as HTMLSelectElement).value);
     });
     document.getElementById('filterWordList').addEventListener('click', (evt) => {
       this.filterWordListUpdate();
@@ -2882,6 +2909,10 @@ export default class OptionPage {
     const wordlistsEnabledInput = document.getElementById('wordlistsEnabled') as HTMLInputElement;
     const collectStats = document.getElementById('collectStats') as HTMLInputElement;
     const configLoggingLevelSelect = document.getElementById('configLoggingLevelSelect') as HTMLSelectElement;
+    const languageSelect = document.getElementById('language') as HTMLSelectElement;
+    if (languageSelect) {
+      this.cfg.language = languageSelect.value;
+    }
     this.cfg.censorCharacter = censorCharacterSelect.value;
     this.cfg.censorFixedLength = censorFixedLengthSelect.selectedIndex;
     this.cfg.defaultWordMatchMethod = defaultWordMatchMethodSelect.selectedIndex;

@@ -1,0 +1,68 @@
+{
+  "app": {
+    "name": "Advanced Profanity Filter",
+    "shortName": "APF"
+  },
+  "buttons": {
+    "add": "إضافة",
+    "backup": "نسخ احتياطي",
+    "cancel": "إلغاء",
+    "export": "تصدير",
+    "import": "استيراد",
+    "ok": "موافق",
+    "remove": "إزالة",
+    "removeAll": "إزالة الكل",
+    "rename": "إعادة تسمية",
+    "reset": "إعادة ضبط",
+    "restoreDefaults": "استعادة الإعدادات الافتراضية",
+    "retry": "إعادة المحاولة",
+    "save": "حفظ",
+    "set": "تعيين",
+    "submit": "إرسال"
+  },
+  "domainMatchModes": {
+    "minimal": "أدنى",
+    "normal": "عادي"
+  },
+  "domainModes": {
+    "advanced": "متقدم",
+    "deep": "عميق",
+    "normal": "عادي"
+  },
+  "filterMethods": {
+    "censor": "حجب",
+    "off": "معطّل",
+    "remove": "إزالة",
+    "substitute": "استبدال"
+  },
+  "logLevels": {
+    "debug": "تصحيح",
+    "error": "خطأ",
+    "info": "معلومات",
+    "warn": "تحذير"
+  },
+  "names": {
+    "changelog": "سجل التغييرات",
+    "help": "مساعدة",
+    "options": "الإعدادات",
+    "substitution": "الاستبدال",
+    "support": "الدعم",
+    "word": "كلمة",
+    "words": "كلمات"
+  },
+  "values": {
+    "defaultWordSubstitution": "محجوبة",
+    "wordlistName": "قائمة الكلمات"
+  },
+  "wordlists": {
+    "allWords": "كل الكلمات",
+    "default": "قائمة الكلمات الافتراضية",
+    "plural": "قوائم الكلمات"
+  },
+  "wordMatchMethods": {
+    "exact": "مطابقة تامة",
+    "partial": "مطابقة جزئية",
+    "regex": "تعبير نمطي",
+    "whole": "كلمة كاملة"
+  }
+}
