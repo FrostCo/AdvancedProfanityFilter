@@ -1,0 +1,16 @@
+{
+  "contextMenu": {
+    "addSelection": "أضف التحديد إلى التصفية",
+    "disableOnce": "تعطيل مرة واحدة",
+    "options": "$t(common:names.options)",
+    "removeSelection": "أزل التحديد من التصفية",
+    "toggleAdvancedForDomain": "بدّل المتقدم لهذا النطاق",
+    "toggleForDomain": "بدّل لهذا النطاق",
+    "toggleForTab": "بدّل لهذا التبويب",
+    "toggleFramesForDomain": "بدّل الإطارات لهذا النطاق"
+  },
+  "updateNotification": {
+    "message": "تم تثبيت التحديث، انقر لعرض سجل التغييرات.",
+    "title": "$t(common:app.name)"
+  }
+}
