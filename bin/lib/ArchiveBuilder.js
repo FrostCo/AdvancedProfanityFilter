@@ -1,6 +1,6 @@
 import fs from 'fs-extra';
 import path from 'path';
-import archiver from 'archiver';
+import { ZipArchive } from 'archiver';
 
 export default class ArchiveBuilder {
   /**
@@ -25,7 +25,7 @@ export default class ArchiveBuilder {
     await fs.ensureDir(this.outputDir);
 
     const output = fs.createWriteStream(this.archivePath);
-    const archive = archiver('zip', { zlib: { level: 9 } });
+    const archive = new ZipArchive({ zlib: { level: 9 } });
 
     return new Promise((resolve, reject) => {
       output.on('close', () => resolve());

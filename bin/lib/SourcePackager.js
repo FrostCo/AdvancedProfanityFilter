@@ -1,5 +1,5 @@
 import fs from 'fs-extra';
-import archiver from 'archiver';
+import { ZipArchive } from 'archiver';
 import BuildUtils from './BuildUtils.js';
 
 // Required for Firefox due to bundled code
@@ -16,7 +16,7 @@ export default class SourcePackager {
   constructor() {
     this.build = fs.readJsonSync(BuildUtils.buildFilePath);
     this.output = fs.createWriteStream(this.filePath);
-    this.archive = archiver('zip', { zlib: { level: 9 } });
+    this.archive = new ZipArchive({ zlib: { level: 9 } });
     this.archive.pipe(this.output);
   }
 
