@@ -1,0 +1,440 @@
+{
+  "bookmarkletsPage": {
+    "buttons": {
+      "installBookmarklet": "$t(common:app.shortName)"
+    },
+    "headers": {
+      "bookmarklet": "$t(options:tabs.bookmarklet)"
+    },
+    "labels": {
+      "useDefaultConfig": "استخدم الإعدادات الافتراضية",
+      "useMyConfig": "استخدم إعداداتي"
+    },
+    "notes": {
+      "explanation": "أنشئ «bookmarklet» من Advanced Profanity Filter لاستخدامه عندما لا تستطيع تثبيت الإضافة",
+      "installBookmarklet": "اسحبه إلى شريط الإشارات أو انسخ العنوان",
+      "learnMore": "اعرف المزيد"
+    }
+  },
+  "bulkWordEditorModal": {
+    "buttons": {
+      "addWord": "أضف كلمة",
+      "addWords": "أضف كلمات دفعة واحدة",
+      "cancel": "$t(common:buttons.cancel)",
+      "save": "$t(common:buttons.save)"
+    },
+    "headers": {
+      "bulkWordEditor": "محرر الكلمات الجماعي"
+    },
+    "messages": {
+      "confirmSave": "هل أنت متأكد أنك تريد حفظ هذه التغييرات؟",
+      "confirmSaveNote": "تأكد من وجود نسخة احتياطية أولًا!",
+      "confirmSaveRetryStorage": "تعذّر حفظ التغييرات لأنها أكبر من أن تُخزَّن. هل تريد إعادة المحاولة باستخدام التخزين المحلي؟",
+      "saveFailed": "$t(options:modals.messages.saveFailed)",
+      "saveSuccess": "حُفظت الكلمات بنجاح."
+    },
+    "notes": {
+      "bulkAddWordsPlaceholder": "أضف كلمات دفعة واحدة (كلمة أو عبارة في كل سطر)"
+    },
+    "options": {
+      "exactMatchMethod": "$t(common:wordMatchMethods.exact)",
+      "partialMatchMethod": "$t(common:wordMatchMethods.partial)",
+      "regexMatchMethod": "$t(common:wordMatchMethods.regex)",
+      "wholeMatchMethod": "$t(common:wordMatchMethods.whole)"
+    },
+    "tableHeaders": {
+      "matchMethod": "$t(options:headers.matchMethod)",
+      "remove": "إزالة",
+      "repeated": "مكررة",
+      "separators": "فواصل",
+      "substitution": "$t(common:names.substitution)",
+      "substitutionCase": "حالة أحرف الاستبدال",
+      "word": "$t(common:names.word)"
+    }
+  },
+  "configsPage": {
+    "buttons": {
+      "exportConfig": "$t(common:buttons.export)",
+      "importConfig": "$t(common:buttons.import)",
+      "removePassword": "$t(common:buttons.remove)",
+      "restoreDefaultConfig": "$t(common:buttons.restoreDefaults)",
+      "setPassword": "$t(common:buttons.set)"
+    },
+    "headers": {
+      "configuration": "الإعدادات",
+      "loggingLevel": "مستوى التسجيل",
+      "password": "كلمة المرور",
+      "storage": "التخزين"
+    },
+    "labels": {
+      "inlineEditor": "محرر مضمّن",
+      "syncLargeSettings": "زامن الإعدادات الكبيرة"
+    },
+    "messages": {
+      "convertStorageCleanupFailed": "تعذّر تنظيف التخزين القديم، وصُدّرت نسخة احتياطية تلقائيًا.",
+      "convertStorageFailed": "تعذّر تحديث تفضيل التخزين.",
+      "convertStorageSuccess": "حُوّل التخزين بنجاح.",
+      "importFailed": "تعذّر استيراد الإعدادات.",
+      "importProcessingFailed": "تعذّرت معالجة الإعدادات الجديدة.",
+      "importRecoveryEmpty": "هذه نسخة احتياطية لاستعادة التخزين، لكنها لا تحتوي إعدادات قابلة للقراءة لاستيرادها.",
+      "importSuccess": "استُوردت الإعدادات بنجاح.",
+      "restoreDefaultsFailed": "تعذّرت استعادة الإعدادات الافتراضية.",
+      "restoreDefaultsSuccess": "استُعيدت الإعدادات الافتراضية.",
+      "updatePasswordFailed": "تعذّر تحديث كلمة المرور."
+    },
+    "notes": {
+      "syncLargeSettings": "الكلمات والنطاقات وغيرها. عطّله إذا نفدت المساحة"
+    },
+    "options": {
+      "debugLogLevel": "$t(common:logLevels.debug)",
+      "errorLogLevel": "$t(common:logLevels.error)",
+      "infoLogLevel": "$t(common:logLevels.info)",
+      "warnLogLevel": "$t(common:logLevels.warn)"
+    }
+  },
+  "confirmModal": {
+    "buttons": {
+      "backup": "$t(common:buttons.backup)",
+      "cancel": "$t(common:buttons.cancel)",
+      "ok": "$t(common:buttons.ok)"
+    },
+    "headers": {
+      "default": "يُرجى التأكيد"
+    },
+    "messages": {
+      "convertStorageToLocal": "سيمنع هذا مزامنة الإعدادات الكبيرة مثل الكلمات والنطاقات، لكنه يتيح لك تخزين المزيد.",
+      "convertStorageToSync": "سيتيح هذا مزامنة الإعدادات الكبيرة مثل الكلمات والنطاقات، لكن حدوده أضيق في مقدار ما يمكنك تخزينه.",
+      "default": "هل أنت متأكد؟",
+      "importConfig": "هل أنت متأكد أنك تريد استبدال إعداداتك الحالية؟",
+      "importConfigRetry": "فشل الاستيراد بسبب حدود التخزين. هل تريد المحاولة مرة أخرى باستخدام التخزين المحلي؟",
+      "removeAllWords": "هل أنت متأكد أنك تريد إزالة كل الكلمات؟",
+      "removePassword": "هل أنت متأكد أنك تريد إزالة كلمة المرور؟",
+      "restoreDefaults": "هل أنت متأكد أنك تريد استعادة الإعدادات الافتراضية؟",
+      "setPassword": "هل أنت متأكد أنك تريد تعيين كلمة المرور إلى '{{password}}'؟"
+    },
+    "notes": {
+      "convertStorage": "تأكد من وجود نسخة احتياطية أولًا!",
+      "convertStorageToLocal": "يمكن للتخزين المحلي تخزين المزيد، لكن أشياء مثل الكلمات والنطاقات لن تتزامن بين الأجهزة."
+    }
+  },
+  "domainsPage": {
+    "buttons": {
+      "removeDomain": "$t(common:buttons.remove)",
+      "saveDomain": "$t(common:buttons.save)"
+    },
+    "headers": {
+      "domain": "النطاق",
+      "domains": "$t(options:tabs.domains)",
+      "frameMode": "نمط الإطارات",
+      "matchMode": "نمط مطابقة النطاق",
+      "mode": "النمط",
+      "textWordlist": "قائمة الكلمات النصية"
+    },
+    "labels": {
+      "filterAllFrames": "صفِّ كل الإطارات",
+      "filterDisabled": "التصفية معطّلة",
+      "filterEnabled": "التصفية مفعّلة",
+      "framesDisabled": "الإطارات معطّلة",
+      "framesEnabled": "الإطارات مفعّلة"
+    },
+    "messages": {
+      "removeFailed": "تعذّرت إزالة النطاق '{{ domain }}'.",
+      "saveFailedGettingSettings": "تعذّر جمع إعدادات النطاق."
+    },
+    "notes": {
+      "domainEnabled": "صفِّ الصفحات على هذا النطاق",
+      "domainExample": "مثال: 'google.com' أو 'mail.google.com'",
+      "filterAllFrames": "صفِّ الإطارات على كل النطاقات",
+      "filterDisabled": "لا تصفِّ الصفحات على هذا النطاق",
+      "framesDisabled": "عطّل تصفية الإطارات على هذا النطاق",
+      "framesEnabled": "صفِّ الإطارات على هذا النطاق",
+      "matchModeMinimal": "صفِّ النطاقات المفعّلة فقط",
+      "matchModeNormal": "صفِّ كل النطاقات"
+    },
+    "options": {
+      "addOrUpdateExistingDomain": "$t(options:options.addOrUpdateExisting)",
+      "advancedDomainMode": "$t(common:domainModes.advanced)",
+      "allWordsWordlist": "$t(common:wordlists.allWords)",
+      "deepDomainMode": "$t(common:domainModes.deep)",
+      "defaultWordlist": "$t(common:wordlists.default)",
+      "minimalDomainMatchMode": "$t(common:domainMatchModes.minimal)",
+      "normalDomainMatchMode": "$t(common:domainMatchModes.normal)",
+      "normalDomainMode": "$t(common:domainModes.normal)"
+    },
+    "validations": {
+      "domainExample": "مثال نطاق صالح: google.com أو www.google.com",
+      "emptyInputError": "يُرجى إدخال قيمة."
+    }
+  },
+  "headers": {
+    "matchMethod": "طريقة المطابقة",
+    "title": "$t(common:app.name)",
+    "wordPhrase": "كلمة/عبارة"
+  },
+  "labels": {
+    "caseInsensitive": "دون حساسية لحالة الأحرف",
+    "caseSensitive": "حساس لحالة الأحرف",
+    "matchRepeatedCharacters": "طابق الأحرف المكررة",
+    "matchSeparators": "طابق الفواصل"
+  },
+  "listsPage": {
+    "buttons": {
+      "addWordlist": "$t(common:buttons.add)",
+      "removeWordFromList": "$t(common:buttons.remove)",
+      "removeWordlist": "$t(common:buttons.remove)",
+      "renameWordlist": "$t(common:buttons.rename)",
+      "saveWordToList": "$t(common:buttons.save)"
+    },
+    "headers": {
+      "allowlist": "القائمة المسموحة",
+      "defaultTextWordlist": "قائمة الكلمات النصية الافتراضية",
+      "wordlistName": "الاسم",
+      "wordlists": "$t(common:wordlists.plural)",
+      "wordPhrase": "$t(options:headers.wordPhrase)"
+    },
+    "labels": {
+      "caseInsensitive": "$t(options:labels.caseInsensitive)",
+      "caseSensitive": "$t(options:labels.caseSensitive)"
+    },
+    "messages": {
+      "confirmRemoveWordlist": "هل أنت متأكد أنك تريد إزالة قائمة الكلمات هذه؟",
+      "removeWordFromAllowlistFailed": "تعذّرت إزالة '{{word}}' من القائمة المسموحة.",
+      "renameWordlistFailed": "تعذّر حفظ اسم قائمة الكلمات.",
+      "saveAllowlistFailed": "تعذّر تحديث القائمة المسموحة.",
+      "saveDefaultWordlistFailed": "تعذّر تحديث قائمة الكلمات الافتراضية."
+    },
+    "notes": {
+      "allowlistCaseSensitive": "(* $t(options:labels.caseSensitive))",
+      "caseInsensitive": "(doghouse: لا تصفِّ 'DogHouse')",
+      "caseSensitive": "(Doghouse: لا تصفِّ 'Doghouse')",
+      "confirmRemoveWordlist": "تزيل قائمة الكلمات من كل الكلمات المسندة إليها أيضًا."
+    },
+    "options": {
+      "addOrUpdateExistingWord": "$t(options:options.addOrUpdateExisting)",
+      "addOrUpdateExistingWordlist": "$t(options:options.addOrUpdateExisting)",
+      "allWordsWordlist": "$t(common:wordlists.allWords)"
+    },
+    "validations": {
+      "wordAlreadyAllowed": "مضافة إلى القائمة المسموحة بالفعل.",
+      "wordlistNameInvalid": "يُرجى إدخال اسم صالح.",
+      "wordlistNameNotUnique": "يُرجى إدخال اسم غير مستخدم.",
+      "wordPhraseInvalid": "$t(options:validations.wordPhraseInvalid)"
+    }
+  },
+  "options": {
+    "addOrUpdateExisting": "أضف، أو حدّث الموجود..."
+  },
+  "passwordModal": {
+    "buttons": {
+      "submitPassword": "$t(common:buttons.submit)"
+    },
+    "headers": {
+      "enterPassword": "أدخل كلمة المرور"
+    }
+  },
+  "settingsPage": {
+    "headers": {
+      "censorSettings": "إعدادات الحجب",
+      "defaultSettings": "الإعدادات الافتراضية (للكلمات والعبارات الجديدة)",
+      "filterMethod": "طريقة التصفية",
+      "generalSettings": "الإعدادات العامة",
+      "substitutionSettings": "إعدادات الاستبدال"
+    },
+    "labels": {
+      "censorCharacter": "حرف الحجب:",
+      "censorFixedLength": "طول ثابت:",
+      "censorPreserveFirst": "أبقِ الحرف الأول",
+      "censorPreserveLast": "أبقِ الحرف الأخير",
+      "defaultSubstitution": "الاستبدال الافتراضي",
+      "defaultWordMatchMethod": "$t(options:headers.matchMethod)",
+      "defaultWordMatchRepeated": "$t(options:labels.matchRepeatedCharacters)",
+      "defaultWordMatchSeparators": "طابق أحرف الفصل",
+      "language": "اللغة",
+      "showContextMenu": "أظهر قائمة السياق",
+      "showCounter": "أظهر عدد الكلمات المصفّاة",
+      "showSummary": "أظهر ملخص الكلمات المصفّاة",
+      "showUpdateNotification": "أظهر إشعار التحديث",
+      "substitutionMark": "ضع الكلمات المستبدلة بين [ ]",
+      "substitutionPreserveCase": "أبقِ حالة أحرف الكلمات المصفّاة",
+      "useDeviceTheme": "استخدم مظهر الجهاز"
+    },
+    "messages": {
+      "saveFilterMethodFailed": "تعذّر تعيين طريقة التصفية.",
+      "saveThemeFailed": "تعذّر تحديث اختيار المظهر."
+    },
+    "notes": {
+      "censorPreserveFirst": "(dog: dog = d**)",
+      "censorPreserveLast": "(dog: dog = **g)",
+      "defaultWordMatchRepeated": "(dog: dddoooggg)",
+      "defaultWordMatchSeparators": "([-_ ] dog تطابق: D-o _g)",
+      "filterMethodCensor": "(dog: dog = d**)",
+      "filterMethodOff": "(معطّل/الملخص فقط)",
+      "filterMethodRemove": "(dog: doghouse = house)",
+      "filterMethodSubstitute": "(dog > cat: dog = cat)",
+      "language": "(لغة هذه الصفحة والنافذة المنبثقة)",
+      "showContextMenu": "(قائمة النقر بزر الفأرة الأيمن)",
+      "showCounter": "(يظهر فوق أيقونة الإضافة)",
+      "showSummary": "(يظهر في نافذة الإضافة المنبثقة)",
+      "substitutionMark": "(dog: dog = [cat])",
+      "substitutionPreserveCase": "(dog: Dog = Cat)",
+      "useDeviceTheme": "(الوضع الفاتح/الداكن)"
+    },
+    "options": {
+      "censorFilterMethod": "$t(common:filterMethods.censor)",
+      "exactMatchMethod": "$t(common:wordMatchMethods.exact)",
+      "offFilterMethod": "$t(common:filterMethods.off)",
+      "originalCcensorFixedLength": "الأصلي",
+      "partialMatchMethod": "$t(common:wordMatchMethods.partial)",
+      "removeFilterMethod": "$t(common:filterMethods.remove)",
+      "substituteFilterMethod": "$t(common:filterMethods.substitute)",
+      "wholeMatchMethod": "$t(common:wordMatchMethods.whole)"
+    }
+  },
+  "statsPage": {
+    "buttons": {
+      "exportStats": "$t(common:buttons.export)",
+      "importStats": "$t(common:buttons.import)",
+      "removeLessUsedWords": "أزل الكلمات",
+      "resetStats": "$t(common:buttons.reset)"
+    },
+    "headers": {
+      "stats": "$t(options:tabs.stats)",
+      "summary": "الملخص",
+      "wordsFiltered": "الكلمات المصفّاة"
+    },
+    "labels": {
+      "collectStats": "اجمع الإحصاءات",
+      "totalWordsFiltered": "إجمالي الكلمات المصفّاة",
+      "trackingSince": "التتبع منذ"
+    },
+    "messages": {
+      "confirmImportStats": "هل أنت متأكد أنك تريد استبدال إحصاءاتك؟",
+      "confirmRemoveLessUsedWords_one": "هل أنت متأكد أنك تريد إزالة {{count}} كلمة؟",
+      "confirmRemoveLessUsedWords_other": "هل أنت متأكد أنك تريد إزالة {{count}} كلمة؟",
+      "confirmRemoveLessUsedWordsNone": "كل الكلمات صُفّيت مرات أكثر من الرقم المُدخل.",
+      "confirmResetStats": "هل أنت متأكد أنك تريد إعادة ضبط إحصاءات التصفية؟",
+      "importFailed": "تعذّر استيراد الإحصاءات.",
+      "importInvalid": "ملف إحصاءات غير صالح.",
+      "loadFailed": "تعذّر تعبئة الإحصاءات.",
+      "prepareLessUsedWordsError": "خطأ أثناء تجهيز الكلمات الأقل استخدامًا.",
+      "resetFailed": "تعذّرت إعادة ضبط الإحصاءات."
+    },
+    "notes": {
+      "collectStats": "(تُحفظ محليًا فقط)",
+      "confirmRemoveLessUsedWordsNone": "جرّب زيادة الرقم لتشمل كلمات أكثر.",
+      "removeLessUsedWords": "أزل الكلمات التي صُفّيت مرات أقل من"
+    },
+    "tableHeaders": {
+      "summaryTotal": "الإجمالي",
+      "summaryWord": "$t(common:names.word)"
+    },
+    "validations": {
+      "lessUsedWordsInvalid": "أدخل عددًا صحيحًا موجبًا."
+    }
+  },
+  "statusModal": {
+    "buttons": {
+      "ok": "$t(common:buttons.ok)"
+    },
+    "headers": {
+      "error": "خطأ",
+      "status": "الحالة",
+      "warning": "تحذير"
+    },
+    "messages": {
+      "error": "فشل الإجراء المطلوب. يُرجى المحاولة مرة أخرى أو التواصل مع الدعم.",
+      "saveFailed": "تعذّر الحفظ.",
+      "saveOptionsFailed": "لم تُحفظ الإعدادات! يُرجى المحاولة مرة أخرى.",
+      "status": "حُدّثت الحالة.",
+      "warning": "إدخال غير صالح."
+    }
+  },
+  "loadErrorModal": {
+    "buttons": {
+      "backup": "$t(common:buttons.backup)",
+      "retry": "$t(common:buttons.retry)"
+    },
+    "headers": {
+      "title": "تعذّر تحميل الإعدادات"
+    },
+    "messages": {
+      "body": "تعذّر تحميل الإعدادات من تخزين المتصفح. يمكنك إعادة المحاولة أو نسخ أي بيانات يمكن قراءتها احتياطيًا. والحفظ معطّل حتى تُحمّل الإعدادات بنجاح.",
+      "restart": "إذا لم تُجدِ إعادة المحاولة، أعد تشغيل متصفحك، ثم حاسوبك إذا استمرت المشكلة. فالمتصفح يعجز أحيانًا مؤقتًا عن الوصول إلى تخزينه، وإعادة التشغيل تحل ذلك عادةً.",
+      "backupFailed": "فشل النسخ الاحتياطي. ومع ذلك حُفظ ملف تشخيصي إن أمكن.",
+      "backupPartial": "نُزّلت النسخة الاحتياطية، لكن بعض التخزين تعذّرت قراءته. راجع الملف للتفاصيل.",
+      "backupSuccess": "نُزّلت النسخة الاحتياطية. احتفظ بهذا الملف في حال احتجت إلى استعادة الإعدادات لاحقًا."
+    }
+  },
+  "tabs": {
+    "bookmarklet": "Bookmarklet",
+    "config": "الإعدادات",
+    "domains": "النطاقات",
+    "help": "$t(common:names.help)",
+    "lists": "القوائم",
+    "settings": "الإعدادات",
+    "stats": "الإحصاءات",
+    "test": "اختبار",
+    "words": "$t(common:names.words)"
+  },
+  "testsPage": {
+    "headers": {
+      "filtered": "المصفّى",
+      "test": "$t(options:tabs.test)"
+    },
+    "notes": {
+      "filteredTextPlaceholder": "أدخل بعض النص أعلاه لاختبار التصفية..."
+    }
+  },
+  "validations": {
+    "wordPhraseInvalid": "يُرجى إدخال كلمة أو عبارة صالحة."
+  },
+  "wordsPage": {
+    "buttons": {
+      "openBulkWordEditor": "المحرر الجماعي",
+      "removeAllWords": "$t(common:buttons.removeAll)",
+      "removeWord": "$t(common:buttons.remove)",
+      "saveWord": "$t(common:buttons.save)"
+    },
+    "headers": {
+      "includeInWordlists": "ضمّن في قوائم الكلمات",
+      "matchMethod": "$t(options:headers.matchMethod)",
+      "other": "أخرى",
+      "substitution": "$t(common:names.substitution)",
+      "wordPhrase": "$t(options:headers.wordPhrase)",
+      "wordsAndPhrases": "الكلمات والعبارات"
+    },
+    "labels": {
+      "caseSensitive": "$t(options:labels.caseSensitive)",
+      "filterWordList": "صفِّ القائمة",
+      "matchRepeated": "$t(options:labels.matchRepeatedCharacters)",
+      "matchSeparators": "$t(options:labels.matchSeparators)"
+    },
+    "messages": {
+      "removeFailed": "تعذّرت إزالة الكلمة '{{word}}'.",
+      "updateFailed": "تعذّر تحديث الكلمة '{{word}}'."
+    },
+    "notes": {
+      "matchExact": "(dog: *** in the doghouse)",
+      "matchPartial": "(dog: *** in the ***house)",
+      "matchRegex": "(تعبير نمطي)",
+      "matchRepeated": "(dog: dddoooggg)",
+      "matchSeparators": "([-_ ] dog تطابق: D-o _g)",
+      "matchWhole": "(dog: *** in the ********)",
+      "wordlistsGettingStarted": "أضف قائمة كلمات (تبويب القوائم) لبدء استخدام هذه الميزة"
+    },
+    "options": {
+      "addOrUpdateExistingWord": "$t(options:options.addOrUpdateExisting)",
+      "exactMatchMethod": "$t(common:wordMatchMethods.exact)",
+      "partialMatchMethod": "$t(common:wordMatchMethods.partial)",
+      "regexMatchMethod": "$t(common:wordMatchMethods.regex)",
+      "wholeMatchMethod": "$t(common:wordMatchMethods.whole)"
+    },
+    "validations": {
+      "regexInvalid": "تعبير نمطي غير صالح.",
+      "substitutionCollision": "يجب أن تكون الكلمة والاستبدال مختلفين.",
+      "substitutionContainsWord": "لا يمكن أن يحتوي الاستبدال الكلمة (يسبب حلقة لا نهائية).",
+      "wordAlreadyListed": "'{{word}}' موجودة في القائمة بالفعل.",
+      "wordPhraseInvalid": "$t(options:validations.wordPhraseInvalid)"
+    }
+  }
+}
